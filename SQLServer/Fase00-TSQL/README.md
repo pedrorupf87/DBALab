@@ -10,7 +10,7 @@ Base de linguagem: consultas, DML, cursores, transações, tratamento de erros, 
 | [adventureworks-lista-01](Exercicios/Enunciados/adventureworks-lista-01.md) e [02](Exercicios/Enunciados/adventureworks-lista-02.md) | AdventureWorks2022 | 194 | Concluída |
 | [northwind-livro-sql-practice-problems](Exercicios/Enunciados/northwind-livro-sql-practice-problems.md) | Northwind | 57 | Concluída |
 | [northwindlab-fechamento](Exercicios/Enunciados/northwindlab-fechamento.md) | NorthwindLab | 14 | Concluída |
-| [bibliotecalab-fechamento](Exercicios/Enunciados/bibliotecalab-fechamento.md) | BibliotecaLab | 12 | A fazer |
+| [bibliotecalab-fechamento](Exercicios/Enunciados/bibliotecalab-fechamento.md) | BibliotecaLab | 12 | Concluída |
 
 ## Fechamento
 
