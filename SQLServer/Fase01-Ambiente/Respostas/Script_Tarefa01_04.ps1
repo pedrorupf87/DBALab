@@ -1,0 +1,2 @@
+sqlcmd -S localhost\ESTUDO -E -W -Q "SET NOCOUNT ON; SELECT SERVERPROPERTY('ProductVersion') AS Build, SERVERPROPERTY('ProductLevel') AS Nivel"
+Get-Service -Name *SQL* | Sort-Object Name | Format-Table Name, Status, StartType -AutoSize
