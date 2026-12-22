@@ -24,13 +24,14 @@ GO
 --##                                                                                                                                                      ##--
 --##########################################################################################################################################################--
 
--- 
+-- Configuram o comportamento do SQL Server para garantir maior compatibilidade com os padroes ANSI/ISO do SQL,
+-- padronizando o tratamento de valores nulos, strings, erros e interpretacao das instrucoes SQL
 SET ANSI_NULLS, ANSI_PADDING, ANSI_WARNINGS, ARITHABORT, CONCAT_NULL_YIELDS_NULL, QUOTED_IDENTIFIER ON;
 
--- 
+-- Determina se o SQL Server deve gerar um erro quando uma operacao matematica resulta em perda de precisao
 SET NUMERIC_ROUNDABORT OFF;
 
--- 
+-- Evita que o SQL Server envie mensagens informando quantas linhas foram afetadas por cada instrucao SQL
 SET NOCOUNT ON;
 GO
 

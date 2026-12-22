@@ -20,7 +20,7 @@ GO
 --##                                                                                                                                                      ##--
 --##########################################################################################################################################################--
 
---
+-- Evita que o SQL Server envie mensagens informando quantas linhas foram afetadas por cada instrucao SQL
 SET NOCOUNT ON;
 GO
 
