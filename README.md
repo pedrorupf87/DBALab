@@ -6,7 +6,7 @@ Atualmente, estou iniciando em SQL Server, contemplando os tópicos de Administr
 
 | Fase | Tema | Status |
 |---|---|---|
-| [Fase00](SQLServer/Fase00-TSQL/) | T-SQL | Listas concluídas; fechamento a fazer |
+| [Fase00](SQLServer/Fase00-TSQL/) | T-SQL | Listas concluídas |
 | [Fase01](SQLServer/Fase01-Ambiente/) | Ambiente e instalação | Cenários prontos |
 | [Fase02](SQLServer/Fase02-Internals/) | Internals e armazenamento | Cenários prontos |
 | [Fase03](SQLServer/Fase03-Backup-Restore/) | Backup e restore | Cenários prontos |

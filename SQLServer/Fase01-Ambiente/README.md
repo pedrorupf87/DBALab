@@ -6,11 +6,11 @@ Conhecer, instalar, atualizar e configurar instâncias SQL Server como um DBA fa
 
 | Item | Situação |
 |---|---|
-| Instância | `MSSQLSERVER` (default), SQL Server 2022 Developer, **16.0.1000.6 RTM, sem CU** |
+| Instância | `ESTUDO` (default), SQL Server 2022 Developer, **16.0.1000.6 RTM, sem CU** |
 | SQL Server Agent | Instalado, parado, início manual |
 | SQL Server Browser | Desabilitado |
 | Bancos de usuário | `Northwind`, `AdventureWorks2022` |
-| Máquina | 12 núcleos lógicos, **7,7 GB de RAM** |
+| Máquina | 08 núcleos lógicos, **31,7 GB de RAM** |
 | Ferramentas | `sqlcmd` instalado; dbatools, Docker e Hyper-V ausentes |
 
 A RAM é o principal limite do laboratório: duas instâncias cabem, desde que cada uma tenha `max server memory` bem ajustado (cenário 04).
